@@ -3,6 +3,7 @@
 import { useState } from "react";
 // Import the CSS file for styling the calculator.
 import "./App.css";
+import { evaluate } from "mathjs";
 
 
 // Create our main App component.
@@ -102,7 +103,7 @@ function App() {
       // Calculate the mathematical expression.
       // Example:
       // eval("10+5") returns 15.
-      const result = eval(expression);
+     const result = evaluate(display);
 
 
       // Convert the result into text.
